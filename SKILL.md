@@ -6,6 +6,11 @@ name: ks-captions
 description: "快手文案标题数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手文案标题数据｜关键词搜索·作品文案·内容详情·互动数据"
+display_name_en: "Kuaishou Captions"
+description_zh: "快手文案标题公开数据（只读）：作品 caption 文案、发布时间与互动数等结构化字段，关键词搜视频（按最多点赞/最新排序），博主作品列表与粉丝、获赞、关注数据，单条视频评论；按关键词做爆款选题与竞品对标（search→comment）。输出结构化 JSON，可直接导入 Excel/BI，用于选题、对标账号、竞品分析、评论舆情监控与文案标题数据整理。无需登录快手、不写操作、零第三方依赖。按量 Token 单次最多 10000 条；包月 Token 搜索 ≤30、作品 ≤50、评论 ≤60 条，超限返回 PLAN_LIMIT。"
+description_en: "Kuaishou (Kwai) public caption and title data, read-only: post captions, publish time and engagement counters in structured JSON; keyword video search with sorting and time filters; a creator’s post list with follower, like and follow counts; video comments for viral topic selection, competitor benchmarking and sentiment monitoring. Structured JSON drops straight into Excel/BI for topic planning, account benchmarking and caption/title data curation. No Kuaishou login, no write operations, zero third-party dependencies. Up to 10,000 records per metered call; on monthly plans search is capped at 30, posts at 50 and comments at 60, beyond which PLAN_LIMIT is returned."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
